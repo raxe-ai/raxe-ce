@@ -550,7 +550,7 @@ RAXE CE ships with telemetry **enabled by default** to help improve community de
 
 ### Disable Telemetry
 
-> **Note:** Disabling telemetry requires **Pro tier or higher**. Community Edition (free) users help improve detection by contributing anonymized metadata. [Upgrade to Pro](https://raxe.ai/pricing) to disable telemetry.
+> **Note:** Disabling telemetry requires **Pro tier or higher**. Community Edition (free) users help improve detection by contributing anonymized metadata. [Upgrade to Pro](https://raxe.ai/faq#pricing) to disable telemetry.
 
 **CLI (Pro+ only):**
 ```bash
@@ -681,6 +681,8 @@ The configuration format changed significantly in v0.1.0. To migrate:
 ---
 
 ## Enterprise/MSSP Configuration
+
+**RAXE Community Edition**
 
 For managed service provider (MSSP) and enterprise multi-tenant deployments, RAXE supports:
 

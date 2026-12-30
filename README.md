@@ -3,6 +3,8 @@
 
   <h3>Threat Detection for AI Agents</h3>
 
+  <p><strong>RAXE Community Edition</strong> is the free, source-available Python scanner on PyPI. It runs on your machine under a proprietary licence.</p>
+
   <p><strong>Stop prompt injection, jailbreaks, and tool attacks before they execute.</strong></p>
   <p>100% local. Sub-5ms rule matching. Free forever.</p>
 
@@ -20,6 +22,7 @@
 
   <p>
     <a href="https://raxe.ai">Website</a> &bull;
+    <a href="https://raxe.ai/enterprise-ai-security">RAXE Enterprise Alpha</a> &bull;
     <a href="https://docs.raxe.ai">Documentation</a> &bull;
     <a href="https://docs.raxe.ai/quickstart">Quick Start</a> &bull;
     <a href="https://x.com/raxeai">X/Twitter</a>
@@ -167,7 +170,7 @@ Purpose-built scanning for autonomous AI agent workflows:
 | **Agent Handoff Scanning** | Attacks in multi-agent communication |
 | **Privilege Escalation** | Unauthorized capability requests |
 
-[View Agentic Security Guide →](https://docs.raxe.ai/agentic-security)
+[View Agentic Security Guide →](https://docs.raxe.ai/sdk/agentic-scanning)
 
 ---
 
@@ -197,7 +200,7 @@ Purpose-built scanning for autonomous AI agent workflows:
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
-[View Architecture Details →](https://docs.raxe.ai/architecture)
+[View Architecture Details →](https://docs.raxe.ai/concepts/architecture)
 
 ---
 
@@ -220,8 +223,10 @@ Also aligned with MITRE ATLAS, NIST AI RMF, and EU AI Act requirements.
 
 ## Enterprise & Compliance
 
-| Requirement | RAXE |
-|-------------|------|
+[RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security) is a separate, self-hosted, single-tenant product for security teams. It logs findings without blocking requests. [Book a walkthrough →](https://raxe.ai/contact)
+
+| Requirement | RAXE Community Edition |
+|-------------|------------------------|
 | **Data residency** | 100% on-device — prompts never leave your infrastructure |
 | **Audit trail** | Every detection logged with rule ID, timestamp, confidence |
 | **Explainability** | See exactly which rule fired and why |
@@ -239,9 +244,7 @@ Stream threat detections to your SOC:
 | ArcSight | SmartConnector |
 | Generic SIEM | CEF over HTTP/Syslog |
 
-[View SIEM Integration Guide →](https://docs.raxe.ai/enterprise/siem)
-
-Need enterprise support? [Contact us →](https://raxe.ai/enterprise)
+[View SIEM Integration Guide →](https://docs.raxe.ai/integrations/siem)
 
 ---
 

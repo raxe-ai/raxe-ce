@@ -1,5 +1,7 @@
 # CI/CD Integration Guide
 
+**RAXE Community Edition**
+
 This guide covers integrating RAXE security scanning into your CI/CD pipelines. RAXE can scan LLM prompts, AI-generated content, and configuration files for security threats as part of your automated build process.
 
 ## Quick Start
@@ -838,4 +840,4 @@ RAXE_VERBOSE=true raxe scan "test prompt" --format text
 
 - Documentation: https://docs.raxe.ai
 - GitHub Issues: https://github.com/raxe-ai/raxe-ce/issues
-- Enterprise Support: https://raxe.ai/enterprise
+- [RAXE Enterprise Alpha for security teams](https://raxe.ai/enterprise-ai-security)

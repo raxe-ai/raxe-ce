@@ -48,8 +48,6 @@ RAXE Community Edition is fundamentally different from most AI security solution
 
 **Bottom line:** RAXE prioritizes transparency, privacy, and education over marketing hype.
 
-**Need more?** RAXE Pro and Enterprise offer advanced features. [Pricing FAQ →](https://raxe.ai/faq#pricing)
-
 ### Why "instrument panel for LLMs"?
 
 Just like a car's dashboard shows you what's happening under the hood (speed, fuel, engine temperature), RAXE gives you **visibility** into LLM security threats in real-time.
@@ -796,29 +794,7 @@ raxe changelog
 - Patch versions (0.x.y): As needed for bugs
 - Major versions (x.0): Annually
 
-### What's the difference between Community, Pro, and Enterprise?
-
-**Scanner plans** — RAXE Enterprise Alpha is a separate product.
-
-| Feature | Community | Pro | Enterprise |
-|---------|-----------|-----|------------|
-| **Detection** | L1 + L2 (515+ rules) | L1-L6 (1000+ rules) | Custom models |
-| **Latency** | <10ms P95 | <5ms P95 | <3ms P95 |
-| **Deployment** | Local only | Local + Cloud | On-prem + Cloud |
-| **Dashboard** | CLI | Web Console | Custom + SSO |
-| **Support** | Community | Priority | Dedicated + SLA |
-| **Price** | **FREE FOREVER** | $99/month | Custom |
-
-**When to upgrade to Pro:**
-- Need cloud dashboards (not CLI logs)
-- Scanning >100k prompts/day
-- Want L3-L6 advanced detection layers
-
-**When to upgrade to Enterprise:**
-- Regulated industries (FinTech, Healthcare, Gov)
-- Need on-prem/air-gapped deployment
-- Require custom detection models
-- Want dedicated security partnership
+### Will Community Edition stay free?
 
 **Community Edition Commitment:**
 - Will **always** remain free
@@ -826,7 +802,7 @@ raxe changelog
 - Privacy-first architecture is **non-negotiable**
 - Core security capabilities never paywalled
 
-**[Pricing FAQ →](https://raxe.ai/faq#pricing) | [Enterprise Contact →](mailto:enterprise@raxe.ai)**
+[RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security) is a separate, self-hosted product for security teams.
 
 ---
 

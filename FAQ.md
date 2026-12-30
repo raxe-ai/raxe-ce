@@ -19,10 +19,6 @@
 
 There are no hidden costs, trials, or feature time-bombs. Community Edition is genuinely free forever.
 
-**Need enterprise features?** RAXE Enterprise includes 1000+ advanced rules, GPU-accelerated classifiers, cloud dashboards, team collaboration, SSO, compliance reporting, and SLA.
-
-The Enterprise plan described here is separate from [RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security), the self-hosted product for security teams.
-
 ### Does RAXE work offline?
 
 **Absolutely!** All scanning happens locally on your device. RAXE is designed with a privacy-first architecture where:

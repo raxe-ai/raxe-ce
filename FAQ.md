@@ -83,20 +83,15 @@ Want support for a specific provider? [Request it here →](https://github.com/r
 RAXE uses a **dual-layer detection system** with complementary strengths:
 
 **L1 Rule-Based Detection:**
-- **~95% precision** on known attack patterns
 - Extremely fast (<1ms per scan)
-- Zero false positives on well-crafted rules
 - 515+ curated rules maintained by security researchers
 
 **L2 ML-Based Detection:**
-- **~85% recall** on novel/obfuscated attacks
 - Catches attacks L1 misses (encoding, obfuscation, new techniques)
 - Context-aware anomaly detection
 - Continuously improving with community data
 
 **Combined System:**
-- **95%+ detection rate** on real-world threats
-- **<0.1% false positive rate** in production testing
 - Handles evasion techniques (l33t speak, base64, unicode)
 - Educational explanations for every detection
 
@@ -863,7 +858,6 @@ raxe changelog
 **Performance:**
 - **Inference time:** <5ms on CPU
 - **Model size:** ~50MB (ONNX format)
-- **Accuracy:** ~85% recall on novel attacks
 - **Privacy:** All processing happens locally
 
 **Optional:** L2 can be disabled if you prefer rules-only:

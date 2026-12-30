@@ -526,7 +526,7 @@ See `examples/plugins/` for working examples:
 
 ## Support
 
-- Documentation: https://docs.raxe.ai/plugins
+- [Plugin API reference](api_reference.md)
 - Issues: https://github.com/raxe-ai/raxe-ce/issues
 - Discussions: https://github.com/raxe-ai/raxe-ce/discussions
 

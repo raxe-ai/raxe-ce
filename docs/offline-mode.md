@@ -1,5 +1,7 @@
 # Offline Mode & Privacy
 
+**RAXE Community Edition**
+
 RAXE is designed with a privacy-first architecture. All threat detection runs locally on your device. This document explains exactly what connects to the internet, what stays local, and how to control it.
 
 ## Table of Contents

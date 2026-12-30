@@ -529,6 +529,8 @@ upstreams:
 
 ### MSSP Integration
 
+**RAXE Community Edition**
+
 For MSSP deployments, configure customer-specific policies:
 
 ```yaml

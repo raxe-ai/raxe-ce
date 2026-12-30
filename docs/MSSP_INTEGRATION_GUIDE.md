@@ -1,5 +1,7 @@
 # MSSP Integration Guide
 
+**RAXE Community Edition**
+
 > Guide for Managed Security Service Providers (MSSPs) to deploy and manage RAXE across multiple customers.
 
 ## Overview

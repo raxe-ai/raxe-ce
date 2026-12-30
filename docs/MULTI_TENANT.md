@@ -4,6 +4,8 @@
 
 # Multi-Tenant Policy Management
 
+**RAXE Community Edition**
+
 RAXE supports multi-tenant deployments where a single installation serves multiple customers, each with their own security policies. This is ideal for:
 
 - **CDN/Platform Providers**: Serve multiple customers from a central router

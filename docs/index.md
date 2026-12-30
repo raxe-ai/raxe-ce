@@ -1,13 +1,13 @@
 <div align="center">
   <img src="https://github.com/raxe-ai/raxe-ce/blob/main/docs/assets/logo-name-only.png?raw=true" alt="RAXE Logo" width="400"/>
 
-  <h1>RAXE Documentation</h1>
+  <h1>RAXE Community Edition Documentation</h1>
   <p><strong>Privacy-first threat detection for LLM applications</strong></p>
 </div>
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![Community Edition](https://img.shields.io/badge/Edition-Community-blue.svg)](https://raxe.ai)
-[![Always Free](https://img.shields.io/badge/Pricing-Free%20Forever-green.svg)](https://raxe.ai/pricing)
+[![Community Edition](https://img.shields.io/badge/Edition-Community-blue.svg)](https://docs.raxe.ai)
+[![Always Free](https://img.shields.io/badge/Pricing-Free%20Forever-green.svg)](https://raxe.ai/faq#pricing)
 
 ---
 
@@ -271,6 +271,6 @@ See [LICENSE](https://github.com/raxe-ai/raxe-ce/blob/main/LICENSE) for complete
 
 **RAXE: Transparency over hype. Privacy by design. Always free.**
 
-[Get Started](../QUICKSTART.md) | [Enterprise Edition](https://raxe.ai/enterprise)
+[Get Started](start-here.md) | [RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security)
 
 </div>

@@ -9,7 +9,7 @@
 ## Quick Navigation
 
 ### Getting Started
-- [Quick Start Guide](../QUICKSTART.md) - Get up and running in 60 seconds
+- [Quick Start Guide](start-here.md) - Get up and running in 60 seconds
 - [Installation](getting-started.md#installation) - Install RAXE via pip or uv
 - [Configuration](configuration.md) - Configure RAXE for your use case
 - [First Scan](getting-started.md#your-first-scan) - Run your first threat detection
@@ -74,7 +74,7 @@ docs/
 ### I want to...
 
 **Get started quickly**
-[Quick Start Guide](../QUICKSTART.md)
+[Quick Start Guide](start-here.md)
 
 **Integrate RAXE into my Python app**
 [Python SDK Examples](examples/basic-usage.md)
@@ -196,6 +196,7 @@ raxe stats
 - [Troubleshooting Guide](troubleshooting.md) - Common issues
 - [FAQ](../FAQ.md) - Frequently asked questions
 - [Email Support](mailto:community@raxe.ai) - Direct support
+- [RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security) - A separate product for security teams
 
 ## Contributing to Documentation
 

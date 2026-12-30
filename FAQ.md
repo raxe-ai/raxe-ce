@@ -19,7 +19,9 @@
 
 There are no hidden costs, trials, or feature time-bombs. Community Edition is genuinely free forever.
 
-**Need enterprise features?** RAXE Enterprise includes 1000+ advanced rules, GPU-accelerated classifiers, cloud dashboards, team collaboration, SSO, compliance reporting, and SLA. [Learn more →](https://raxe.ai/enterprise)
+**Need enterprise features?** RAXE Enterprise includes 1000+ advanced rules, GPU-accelerated classifiers, cloud dashboards, team collaboration, SSO, compliance reporting, and SLA.
+
+The Enterprise plan described here is separate from [RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security), the self-hosted product for security teams.
 
 ### Does RAXE work offline?
 
@@ -46,7 +48,7 @@ RAXE Community Edition is fundamentally different from most AI security solution
 
 **Bottom line:** RAXE prioritizes transparency, privacy, and education over marketing hype.
 
-**Need more?** RAXE Pro and Enterprise offer advanced features. [Compare editions →](https://raxe.ai/pricing)
+**Need more?** RAXE Pro and Enterprise offer advanced features. [Pricing FAQ →](https://raxe.ai/faq#pricing)
 
 ### Why "instrument panel for LLMs"?
 
@@ -104,7 +106,7 @@ RAXE uses a **dual-layer detection system** with complementary strengths:
 - Handles evasion techniques (l33t speak, base64, unicode)
 - Educational explanations for every detection
 
-**Note:** Accuracy depends on rule quality and configuration. We publish [quarterly accuracy reports](https://raxe.ai/accuracy) with real-world data.
+**Note:** Accuracy depends on rule quality and configuration.
 
 ### Can I use RAXE in production?
 
@@ -306,9 +308,9 @@ We collect:
 
 **Trust, but verify.** Privacy is guaranteed, not promised.
 
-### How is RAXE different from proprietary solutions?
+### How does RAXE Community Edition compare with closed-source solutions?
 
-| Aspect | RAXE Community | Proprietary Solutions |
+| Aspect | RAXE Community | Closed-source solutions |
 |--------|----------------|---------------------|
 | **Detection Rules** | 515+ community rules | Closed, can't audit |
 | **Privacy** | Local-first, verifiable | Cloud-only, trust required |
@@ -785,9 +787,8 @@ raxe changelog
 **Follow along:**
 
 - 🐦 **Twitter/X:** [@raxeai](https://twitter.com/raxeai) - Product updates
-- 📰 **Blog:** [raxe.ai/blog](https://raxe.ai/blog) - Deep dives and tutorials
+- 📰 **Guides:** [raxe.ai/guides](https://raxe.ai/guides) - AI agent security guides
 - 💬 **Slack:** [Join RAXE Slack](https://join.slack.com/t/raxeai/shared_invite/zt-3kch8c9zp-A8CMJYWQjBBpzV4KNnAQcQ) - Community discussions
-- 📧 **Newsletter:** [raxe.ai/newsletter](https://raxe.ai/newsletter) - Monthly updates
 - ⭐ **GitHub:** [Watch releases](https://github.com/raxe-ai/raxe-ce) - Version announcements
 
 **Release Schedule:**
@@ -796,6 +797,8 @@ raxe changelog
 - Major versions (x.0): Annually
 
 ### What's the difference between Community, Pro, and Enterprise?
+
+**Scanner plans** — RAXE Enterprise Alpha is a separate product.
 
 | Feature | Community | Pro | Enterprise |
 |---------|-----------|-----|------------|
@@ -823,7 +826,7 @@ raxe changelog
 - Privacy-first architecture is **non-negotiable**
 - Core security capabilities never paywalled
 
-**[Join Pro Waitlist →](https://raxe.ai/waitlist) | [Enterprise Contact →](mailto:enterprise@raxe.ai)**
+**[Pricing FAQ →](https://raxe.ai/faq#pricing) | [Enterprise Contact →](mailto:enterprise@raxe.ai)**
 
 ---
 

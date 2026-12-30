@@ -13,7 +13,7 @@ RAXE Community Edition is built on **Clean Architecture** principles with strict
 RAXE is designed around three core principles:
 
 1. **Privacy by Architecture** - Local-first design makes privacy violations impossible, not just improbable
-2. **Transparency Through Code** - Open source architecture that can be audited and verified
+2. **Transparency Through Code** - You can inspect the source code under a proprietary licence.
 3. **Domain Purity** - Core business logic isolated from I/O operations for testability and clarity
 
 ## Architecture Layers

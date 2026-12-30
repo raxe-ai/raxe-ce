@@ -23,8 +23,8 @@
   <p>
     <a href="https://raxe.ai">Website</a> &bull;
     <a href="https://raxe.ai/enterprise-ai-security">RAXE Enterprise Alpha</a> &bull;
-    <a href="https://docs.raxe.ai">Documentation</a> &bull;
-    <a href="https://docs.raxe.ai/quickstart">Quick Start</a> &bull;
+    <a href="docs/README.md">Documentation</a> &bull;
+    <a href="docs/start-here.md">Quick Start</a> &bull;
     <a href="https://x.com/raxeai">X/Twitter</a>
   </p>
 </div>
@@ -41,7 +41,6 @@ RAXE catches attacks the model can't:
 
 - **515+ detection rules** covering prompt injection, jailbreaks, encoding attacks
 - **On-device ML ensemble** (5 neural network heads) for novel attacks
-- **94.7% true positive rate** with <4% false positives (internal benchmark)
 - **Sub-5ms L1 rule matching** — fast enough for real-time protection
 
 Install and scan in 30 seconds. L1 rules ship with the package — no downloads, no config.
@@ -98,15 +97,13 @@ pip install raxe[litellm]      # LiteLLM
 | Endpoint | CrowdStrike, SentinelOne | Processes, files |
 | **Agent** | **RAXE** | Prompts, reasoning, tool calls, memory |
 
-### Detection Performance
+### Scan Speed
 
 | Metric | L1 (Rules) | L2 (ML) | Combined |
 |--------|------------|---------|----------|
-| True Positive Rate | 89.5% | 91.2% | **94.7%** |
-| False Positive Rate | 2.1% | 6.4% | **3.8%** |
 | P95 Latency | <5ms | ~40ms | **~45ms** |
 
-*Internal benchmark on RAXE threat corpus (10K+ labeled samples)* — [View latency benchmarks →](docs/benchmarks.md)
+[View latency benchmarks →](docs/benchmarks.md)
 
 ---
 
@@ -154,7 +151,7 @@ scanner = create_agent_scanner(Raxe(), AgentScannerConfig(execution_mode="backgr
 scanner.scan_prompt("user input")  # Returns in <1ms, scan runs in background
 ```
 
-[View all integration guides →](https://docs.raxe.ai/integrations)
+[View all integration guides →](docs/integrations/)
 
 ---
 
@@ -170,7 +167,7 @@ Purpose-built scanning for autonomous AI agent workflows:
 | **Agent Handoff Scanning** | Attacks in multi-agent communication |
 | **Privilege Escalation** | Unauthorized capability requests |
 
-[View Agentic Security Guide →](https://docs.raxe.ai/sdk/agentic-scanning)
+[View Agentic Security Guide →](docs/AGENT_SECURITY.md)
 
 ---
 
@@ -200,7 +197,7 @@ Purpose-built scanning for autonomous AI agent workflows:
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
-[View Architecture Details →](https://docs.raxe.ai/concepts/architecture)
+[View Architecture Details →](docs/architecture.md)
 
 ---
 
@@ -244,8 +241,6 @@ Stream threat detections to your SOC:
 | ArcSight | SmartConnector |
 | Generic SIEM | CEF over HTTP/Syslog |
 
-[View SIEM Integration Guide →](https://docs.raxe.ai/integrations/siem)
-
 ---
 
 ## FAQ
@@ -259,7 +254,7 @@ No. Your prompts never leave your device. All scanning runs 100% locally. RAXE d
 <details>
 <summary><strong>Will RAXE slow down my agent?</strong></summary>
 
-L1 rule-based detection completes in under 5ms (P95). With L2 ML detection, combined scans take ~45ms. For latency-sensitive apps, use **background scan mode** — the scan runs asynchronously while your code continues immediately (~0ms overhead). See [Background Scanning →](https://docs.raxe.ai/sdk/python#background-scanning)
+L1 rule-based detection completes in under 5ms (P95). With L2 ML detection, combined scans take ~45ms. For latency-sensitive apps, use **background scan mode** — the scan runs asynchronously while your code continues immediately (~0ms overhead).
 </details>
 
 <details>
@@ -275,7 +270,7 @@ By default, RAXE logs threats without blocking (safe mode). Configure `on_threat
 RAXE is **community-driven** — like Snort rules or YARA signatures, but for AI agents.
 
 - **Submit detection rules** — [Open an issue](https://github.com/raxe-ai/raxe-ce/issues)
-- **Report false positives** — Help us reduce FPR below 3%
+- **Report false positives** — [Open an issue](https://github.com/raxe-ai/raxe-ce/issues)
 - **Join the conversation** — [X/Twitter](https://x.com/raxeai) • [GitHub Discussions](https://github.com/raxe-ai/raxe-ce/discussions)
 
 [Contributing Guide](CONTRIBUTING.md) | [Security Policy](SECURITY.md)
@@ -286,9 +281,9 @@ RAXE is **community-driven** — like Snort rules or YARA signatures, but for AI
 
 | Resource | Link |
 |----------|------|
-| Documentation | [docs.raxe.ai](https://docs.raxe.ai) |
-| Quick Start | [docs.raxe.ai/quickstart](https://docs.raxe.ai/quickstart) |
-| Integrations | [docs.raxe.ai/integrations](https://docs.raxe.ai/integrations) |
+| Documentation | [docs](docs/README.md) |
+| Quick Start | [Start here](docs/start-here.md) |
+| Integrations | [Integration guides](docs/integrations/) |
 | Website | [raxe.ai](https://raxe.ai) |
 | X/Twitter | [@raxeai](https://x.com/raxeai) |
 
@@ -306,6 +301,6 @@ RAXE Community Edition is proprietary software, free for use. See [LICENSE](LICE
 
 100% local. Sub-5ms rules. Free forever.
 
-[Get Started →](https://docs.raxe.ai/quickstart)
+[Get Started →](docs/start-here.md)
 
 </div>

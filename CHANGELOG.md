@@ -1,6 +1,59 @@
 # CHANGELOG
 
 
+## v0.15.1 (2027-01-01)
+
+### Bug Fixes
+
+- **package**: Correct the PyPI description, links and company name [skip ci]
+  ([`70eb7a6`](https://github.com/raxe-ai/raxe-ce/commit/70eb7a64aa0d145b89e05eeafb2d0080fdd5cca1))
+
+Text only. The scanner code, rules and models do not change. Automatic steps skipped so the
+  container image is not rebuilt.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_01NwtEmCHE4cPgUmX5gHBFrF
+
+### Documentation
+
+- Name the Community Edition clearly and fix old raxe.ai links (#81) [skip ci]
+  ([`c951540`](https://github.com/raxe-ai/raxe-ce/commit/c951540571f07c9424941346aa5622346467f1ed))
+
+Text and links only. Automatic steps skipped so the container image is not rebuilt.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_01NwtEmCHE4cPgUmX5gHBFrF
+
+- Remove accuracy figures and dead docs links from the README and FAQ [skip ci]
+  ([`795c4e9`](https://github.com/raxe-ai/raxe-ce/commit/795c4e92f8bf60db0073da65a134b4481d5ff34e))
+
+Text only, two files.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_01NwtEmCHE4cPgUmX5gHBFrF
+
+- Remove the old Enterprise scanner plan from the FAQ [skip ci]
+  ([`5cac0af`](https://github.com/raxe-ai/raxe-ce/commit/5cac0af3b13c4ff15508dea3a19beea2c2ce2330))
+
+Text only, one file.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_01NwtEmCHE4cPgUmX5gHBFrF
+
+- Remove the old Pro plan from the FAQ [skip ci]
+  ([`dbccf9f`](https://github.com/raxe-ai/raxe-ce/commit/dbccf9f5689d5e62359cb1509e0a5d1fa026d7b9))
+
+Text only, one file.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_01NwtEmCHE4cPgUmX5gHBFrF
+
+
 ## v0.15.0 (2026-03-30)
 
 ### Features

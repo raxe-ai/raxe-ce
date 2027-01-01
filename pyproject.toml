@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "raxe"
-version = "0.15.0"
+version = "0.15.1"
 description = "RAXE Community Edition: a free Python scanner that checks LLM prompts, responses and agent tool calls for signs of attack. Runs on your machine."
 authors = [{name = "RAXE AI Limited", email = "hello@raxe.ai"}]
 license = {text = "Proprietary - See LICENSE file"}

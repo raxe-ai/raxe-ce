@@ -5,8 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "raxe"
 version = "0.15.0"
-description = "RAXE Community Edition - AI Security for Everyone. 514 threat detection rules, L2 ML classification, energy-based anomaly detection, always free."
-authors = [{name = "RAXE Technologies, Inc.", email = "hello@raxe.ai"}]
+description = "RAXE Community Edition: a free Python scanner that checks LLM prompts, responses and agent tool calls for signs of attack. Runs on your machine."
+authors = [{name = "RAXE AI Limited", email = "hello@raxe.ai"}]
 license = {text = "Proprietary - See LICENSE file"}
 readme = "README.md"
 requires-python = ">=3.10"
@@ -149,7 +149,7 @@ all = [
 
 [project.urls]
 Homepage = "https://raxe.ai"
-Documentation = "https://docs.raxe.ai"
+Documentation = "https://github.com/raxe-ai/raxe-ce/blob/main/docs/README.md"
 Repository = "https://github.com/raxe-ai/raxe-ce"
 "Bug Tracker" = "https://github.com/raxe-ai/raxe-ce/issues"
 "RAXE Enterprise Alpha" = "https://raxe.ai/enterprise-ai-security"

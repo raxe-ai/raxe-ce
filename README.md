@@ -22,7 +22,7 @@
 
   <p>
     <a href="https://raxe.ai">Website</a> &bull;
-    <a href="https://raxe.ai/enterprise-ai-security">RAXE Enterprise Alpha</a> &bull;
+    <a href="https://raxe.ai/enterprise-ai-security">RAXE for security teams</a> &bull;
     <a href="https://github.com/raxe-ai/raxe-ce/blob/main/docs/README.md">Documentation</a> &bull;
     <a href="https://github.com/raxe-ai/raxe-ce/blob/main/docs/start-here.md">Quick Start</a> &bull;
     <a href="https://x.com/raxeai">X/Twitter</a>
@@ -35,7 +35,7 @@
 
 RAXE Community Edition is a **Python scanner for LLM prompts, responses and agent tool calls**. It looks for signs of an attack and tells you which rule matched.
 
-It is separate from [RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security), the self-hosted product for security teams.
+It is separate from [RAXE](https://raxe.ai/enterprise-ai-security), self-hosted AI agent security for security teams.
 
 It includes:
 
@@ -224,7 +224,7 @@ Also aligned with MITRE ATLAS, NIST AI RMF, and EU AI Act requirements.
 
 ## Enterprise & Compliance
 
-[RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security) is a separate, self-hosted, single-tenant product for security teams. It logs findings without blocking requests. [Book a walkthrough →](https://raxe.ai/contact)
+[RAXE](https://raxe.ai/enterprise-ai-security) is a separate product: self-hosted AI agent security for security teams. It shows what agents actually did and keeps the evidence on a server you control. It logs findings without blocking requests. [Book a walkthrough →](https://raxe.ai/contact)
 
 | Requirement | RAXE Community Edition |
 |-------------|------------------------|

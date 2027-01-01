@@ -271,6 +271,6 @@ See [LICENSE](https://github.com/raxe-ai/raxe-ce/blob/main/LICENSE) for complete
 
 **RAXE: Transparency over hype. Privacy by design. Always free.**
 
-[Get Started](start-here.md) | [RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security)
+[Get Started](start-here.md) | [RAXE for security teams](https://raxe.ai/enterprise-ai-security)
 
 </div>

@@ -793,7 +793,7 @@ raxe changelog
 - Privacy-first architecture is **non-negotiable**
 - Core security capabilities never paywalled
 
-[RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security) is a separate, self-hosted product for security teams.
+[RAXE](https://raxe.ai/enterprise-ai-security) is a separate product: self-hosted AI agent security for security teams.
 
 ---
 

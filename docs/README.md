@@ -196,7 +196,7 @@ raxe stats
 - [Troubleshooting Guide](troubleshooting.md) - Common issues
 - [FAQ](../FAQ.md) - Frequently asked questions
 - [Email Support](mailto:community@raxe.ai) - Direct support
-- [RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security) - A separate product for security teams
+- [RAXE for security teams](https://raxe.ai/enterprise-ai-security) - A separate, self-hosted product
 
 ## Contributing to Documentation
 

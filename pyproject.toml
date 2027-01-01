@@ -152,7 +152,7 @@ Homepage = "https://raxe.ai"
 Documentation = "https://github.com/raxe-ai/raxe-ce/blob/main/docs/README.md"
 Repository = "https://github.com/raxe-ai/raxe-ce"
 "Bug Tracker" = "https://github.com/raxe-ai/raxe-ce/issues"
-"RAXE Enterprise Alpha" = "https://raxe.ai/enterprise-ai-security"
+"RAXE for security teams" = "https://raxe.ai/enterprise-ai-security"
 "Book a walkthrough" = "https://raxe.ai/contact"
 
 [project.scripts]

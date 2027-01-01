@@ -840,4 +840,4 @@ RAXE_VERBOSE=true raxe scan "test prompt" --format text
 
 - Documentation: https://docs.raxe.ai
 - GitHub Issues: https://github.com/raxe-ai/raxe-ce/issues
-- [RAXE Enterprise Alpha for security teams](https://raxe.ai/enterprise-ai-security)
+- [RAXE for security teams](https://raxe.ai/enterprise-ai-security)

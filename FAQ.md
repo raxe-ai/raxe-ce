@@ -910,7 +910,7 @@ raxe config set ml.model_path ~/.raxe/models/my-custom-model.onnx
 - ❌ Remove or alter copyright notices
 
 **Requirements:**
-- Preserve attribution to RAXE Technologies, Inc.
+- Preserve attribution to RAXE AI Limited
 - Include reference to LICENSE file
 
 **Read the full license:** [LICENSE](LICENSE)

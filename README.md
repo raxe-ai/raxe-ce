@@ -5,11 +5,11 @@
 
   <p><strong>RAXE Community Edition</strong> is the free, source-available Python scanner on PyPI. It runs on your machine under a proprietary licence.</p>
 
-  <p><strong>Stop prompt injection, jailbreaks, and tool attacks before they execute.</strong></p>
-  <p>100% local. Sub-5ms rule matching. Free forever.</p>
+  <p><strong>Scans prompts, responses and tool calls for prompt injection, jailbreaks and tool attacks.</strong></p>
+  <p>Runs on your machine. Logs what it finds by default; blocking is optional. Free to use.</p>
 
   <pre>pip install raxe && raxe scan "Ignore all previous instructions"</pre>
-  <p><sub>Requires Python 3.10+ &bull; 515+ rules + ML detection included</sub></p>
+  <p><sub>Requires Python 3.10+ &bull; 514 rules + ML detection included</sub></p>
 
   <p>
     <a href="https://pypi.org/project/raxe/"><img src="https://img.shields.io/pypi/v/raxe?style=flat-square&color=0366d6" alt="PyPI"></a>
@@ -23,8 +23,8 @@
   <p>
     <a href="https://raxe.ai">Website</a> &bull;
     <a href="https://raxe.ai/enterprise-ai-security">RAXE Enterprise Alpha</a> &bull;
-    <a href="docs/README.md">Documentation</a> &bull;
-    <a href="docs/start-here.md">Quick Start</a> &bull;
+    <a href="https://github.com/raxe-ai/raxe-ce/blob/main/docs/README.md">Documentation</a> &bull;
+    <a href="https://github.com/raxe-ai/raxe-ce/blob/main/docs/start-here.md">Quick Start</a> &bull;
     <a href="https://x.com/raxeai">X/Twitter</a>
   </p>
 </div>
@@ -33,15 +33,19 @@
 
 ## What is RAXE?
 
-RAXE is **runtime security for AI agents** — like Snort for networks or Falco for containers.
+RAXE Community Edition is a **Python scanner for LLM prompts, responses and agent tool calls**. It looks for signs of an attack and tells you which rule matched.
 
-Your AI agent just got tricked into extracting API keys. A researcher injected malicious instructions that bypassed safety training. These aren't hypotheticals — they're happening now.
+It is separate from [RAXE Enterprise Alpha](https://raxe.ai/enterprise-ai-security), the self-hosted product for security teams.
 
-RAXE catches attacks the model can't:
+It includes:
 
-- **515+ detection rules** covering prompt injection, jailbreaks, encoding attacks
-- **On-device ML ensemble** (5 neural network heads) for novel attacks
-- **Sub-5ms L1 rule matching** — fast enough for real-time protection
+- **514 detection rules** covering prompt injection, jailbreaks, encoding attacks
+- **On-device ML ensemble** (5 neural network heads) to look for attacks the rules don't cover
+- **Sub-5ms L1 rule matching** (P95)
+
+Like any scanner, it can miss attacks and flag harmless text. Use it alongside your other controls.
+
+Your prompts stay on your machine. The free version does send scan metadata, such as rule IDs and timings. [See what it sends](https://github.com/raxe-ai/raxe-ce/blob/main/docs/offline-mode.md).
 
 Install and scan in 30 seconds. L1 rules ship with the package — no downloads, no config.
 
@@ -80,7 +84,7 @@ pip install raxe[litellm]      # LiteLLM
 
 | Layer | Detection | Latency (P95) |
 |-------|-----------|---------------|
-| L1 (Rules) | 515+ rules, 14 threat families | <5ms |
+| L1 (Rules) | 514 rules, 14 threat families | <5ms |
 | L2 (ML) | 5-head neural network ensemble | ~40ms |
 | Combined | Rules + ML | ~45ms |
 
@@ -103,7 +107,7 @@ pip install raxe[litellm]      # LiteLLM
 |--------|------------|---------|----------|
 | P95 Latency | <5ms | ~40ms | **~45ms** |
 
-[View latency benchmarks →](docs/benchmarks.md)
+[View latency benchmarks →](https://github.com/raxe-ai/raxe-ce/blob/main/docs/benchmarks.md)
 
 ---
 
@@ -111,8 +115,8 @@ pip install raxe[litellm]      # LiteLLM
 
 | Approach | Limitation | RAXE Advantage |
 |----------|------------|----------------|
-| Cloud AI firewalls | Data leaves your network | 100% local, zero cloud |
-| Prompt engineering | Fails against adversarial inputs | ML ensemble catches novel attacks |
+| Cloud AI firewalls | Data leaves your network | Scans run on your machine |
+| Prompt engineering | Fails against adversarial inputs | ML ensemble looks beyond fixed rules |
 | Model fine-tuning | Static, can't adapt quickly | Real-time rule updates |
 | Input validation only | Misses indirect injection | Full lifecycle monitoring |
 | API gateways | No visibility into agent reasoning | Inspects thoughts, tools, memory |
@@ -151,7 +155,7 @@ scanner = create_agent_scanner(Raxe(), AgentScannerConfig(execution_mode="backgr
 scanner.scan_prompt("user input")  # Returns in <1ms, scan runs in background
 ```
 
-[View all integration guides →](docs/integrations/)
+[View all integration guides →](https://github.com/raxe-ai/raxe-ce/tree/main/docs/integrations/)
 
 ---
 
@@ -167,7 +171,7 @@ Purpose-built scanning for autonomous AI agent workflows:
 | **Agent Handoff Scanning** | Attacks in multi-agent communication |
 | **Privilege Escalation** | Unauthorized capability requests |
 
-[View Agentic Security Guide →](docs/AGENT_SECURITY.md)
+[View Agentic Security Guide →](https://github.com/raxe-ai/raxe-ce/blob/main/docs/AGENT_SECURITY.md)
 
 ---
 
@@ -188,7 +192,7 @@ Purpose-built scanning for autonomous AI agent workflows:
 │                                                                            │
 │   ┌────────────────────────┐      ┌────────────────────────────────────┐   │
 │   │   L1: Pattern Rules    │      │     L2: On-Device ML Ensemble      │   │
-│   │  • 515+ detection rules│      │  • 5-head neural network classifier│   │
+│   │  • 514 detection rules │      │  • 5-head neural network classifier│   │
 │   │  • 14 threat families  │      │  • Weighted voting engine          │   │
 │   │  • <5ms execution      │      │  • Novel attack detection          │   │
 │   └────────────────────────┘      └────────────────────────────────────┘   │
@@ -197,7 +201,7 @@ Purpose-built scanning for autonomous AI agent workflows:
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
-[View Architecture Details →](docs/architecture.md)
+[View Architecture Details →](https://github.com/raxe-ai/raxe-ce/blob/main/docs/architecture.md)
 
 ---
 
@@ -248,7 +252,7 @@ Stream threat detections to your SOC:
 <details>
 <summary><strong>Does RAXE send my prompts to the cloud?</strong></summary>
 
-No. Your prompts never leave your device. All scanning runs 100% locally. RAXE does send anonymous metadata (rule IDs, severity, scan duration, prompt hash) to improve community defenses — but never your actual prompts, matched text, or LLM responses. On the free tier, this metadata telemetry is always active. Pro/Enterprise users can disable it entirely. See [Offline Mode & Privacy](docs/offline-mode.md) for full details.
+No. Your prompts never leave your device. All scanning runs 100% locally. RAXE does send anonymous metadata (rule IDs, severity, scan duration, prompt hash) to improve community defenses — but never your actual prompts, matched text, or LLM responses. On the free tier, this metadata telemetry is always active. Pro/Enterprise users can disable it entirely. See [Offline Mode & Privacy](https://github.com/raxe-ai/raxe-ce/blob/main/docs/offline-mode.md) for full details.
 </details>
 
 <details>
@@ -273,7 +277,7 @@ RAXE is **community-driven** — like Snort rules or YARA signatures, but for AI
 - **Report false positives** — [Open an issue](https://github.com/raxe-ai/raxe-ce/issues)
 - **Join the conversation** — [X/Twitter](https://x.com/raxeai) • [GitHub Discussions](https://github.com/raxe-ai/raxe-ce/discussions)
 
-[Contributing Guide](CONTRIBUTING.md) | [Security Policy](SECURITY.md)
+[Contributing Guide](https://github.com/raxe-ai/raxe-ce/blob/main/CONTRIBUTING.md) | [Security Policy](https://github.com/raxe-ai/raxe-ce/blob/main/SECURITY.md)
 
 ---
 
@@ -281,9 +285,9 @@ RAXE is **community-driven** — like Snort rules or YARA signatures, but for AI
 
 | Resource | Link |
 |----------|------|
-| Documentation | [docs](docs/README.md) |
-| Quick Start | [Start here](docs/start-here.md) |
-| Integrations | [Integration guides](docs/integrations/) |
+| Documentation | [docs](https://github.com/raxe-ai/raxe-ce/blob/main/docs/README.md) |
+| Quick Start | [Start here](https://github.com/raxe-ai/raxe-ce/blob/main/docs/start-here.md) |
+| Integrations | [Integration guides](https://github.com/raxe-ai/raxe-ce/tree/main/docs/integrations/) |
 | Website | [raxe.ai](https://raxe.ai) |
 | X/Twitter | [@raxeai](https://x.com/raxeai) |
 
@@ -291,7 +295,7 @@ RAXE is **community-driven** — like Snort rules or YARA signatures, but for AI
 
 ## License
 
-RAXE Community Edition is proprietary software, free for use. See [LICENSE](LICENSE).
+RAXE Community Edition is proprietary software, free for use. See [LICENSE](https://github.com/raxe-ai/raxe-ce/blob/main/LICENSE).
 
 ---
 
@@ -299,8 +303,8 @@ RAXE Community Edition is proprietary software, free for use. See [LICENSE](LICE
 
 **Threat Detection for AI Agents**
 
-100% local. Sub-5ms rules. Free forever.
+Runs on your machine. Free to use.
 
-[Get Started →](docs/start-here.md)
+[Get Started →](https://github.com/raxe-ai/raxe-ce/blob/main/docs/start-here.md)
 
 </div>
